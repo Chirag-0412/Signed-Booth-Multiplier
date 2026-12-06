@@ -6,7 +6,7 @@ module booth_multiplier_tb;
     reg signed [15:0] expected;
     integer i, j, errors;
 
-    booth_corrected dut(.x(x), .y(y), .p(p));
+    booth_multiplier dut(.x(x), .y(y), .p(p));
 
     initial begin
         errors = 0;
