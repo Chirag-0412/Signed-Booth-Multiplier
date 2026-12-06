@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-module booth_corrected_tb;
+module booth_multiplier_tb;
     reg [7:0] x, y;
     wire [15:0] p;
     reg signed [7:0] signed_x, signed_y;
