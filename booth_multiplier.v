@@ -1,7 +1,7 @@
 // Separate radix-4 Booth implementation for two signed 8-bit operands.
 // Inputs are bit patterns; x is explicitly sign extended before recoding.
 // Output p holds the complete signed 16-bit product in two's complement.
-module booth_corrected(
+module booth_multiplier(
     input  [7:0] x, y,
     output [15:0] p
 );
