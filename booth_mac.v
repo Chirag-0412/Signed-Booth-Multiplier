@@ -7,7 +7,7 @@ module booth_mac(
     output reg overflow
 );
     wire [15:0] product;
-    booth_corrected multiplier(.x(x), .y(y), .p(product));
+    booth_multiplier multiplier(.x(x), .y(y), .p(product));
 
     // 25-bit sum retains the sign beyond the 24-bit accumulator range.
     wire signed [24:0] next_sum =
