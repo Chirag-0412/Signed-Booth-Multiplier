@@ -52,7 +52,7 @@ module booth_mac_tb;
         apply(8'd0, 8'd0, 1'b0);
         for (i=0; i<1050; i=i+1)
             apply(8'h80, 8'd127, 1'b1); // negative saturation
-        @(negedge clk); reset=1; enable=0;
+        @(negedge clk); x=8'd3; y=8'd4; reset=1; enable=1;
         @(posedge clk); #1;
         if (acc !== 24'sd0 || overflow !== 0) begin
             $display("FAIL final reset"); errors=errors+1;
